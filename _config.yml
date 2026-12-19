@@ -12,7 +12,7 @@ locale                   : "en-US"
 site_theme               : "default"
 title                    : "Ximu Wang | Mathematics"
 title_separator          : "-"
-name                     : "Ximu Wang (王熹慕)"
+name                     : "Ximu Wang "
 description              : "Personal academic website of Ximu Wang."
 url                      : "https://ximuwangmath.github.io"
 baseurl                  : ""
@@ -22,7 +22,7 @@ repository               : "ximuwangmath/ximuwangmath.github.io"
 author:
   # Biographic information
   avatar           : "profile.png"
-  name             : "Ximu Wang (王熹慕)"
+  name             : "Ximu Wang"
   pronouns         :
   bio              : "Graduate Student in Mathematics"
   location         : "New Brunswick, NJ, USA"
