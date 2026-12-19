@@ -42,3 +42,5 @@ body { background-image: url("/images/homepage-background.jpg"); background-size
 #main { background-color: var(--global-bg-color); background-color: color-mix(in srgb, var(--global-bg-color) 90%, transparent); width: calc(100% - 2rem); margin: 1.5rem auto; padding: 1.5rem; border-radius: 12px; box-shadow: 0 10px 40px rgba(0, 0, 0, 0.12); }
 .author__avatar img { border-radius: 0; width: 175px; max-width: 100%; height: auto; max-height: none; }
 .page__footer::after { content: "Background photo: Edoardo Bortoli / Unsplash"; display: block; max-width: 1280px; margin: auto; padding: 0 1em 1em; font-size: 0.65em; }
+
+.page__footer { display: none; }
