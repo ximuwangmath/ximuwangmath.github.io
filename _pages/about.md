@@ -17,6 +17,6 @@ Hopf algebras · Rota–Baxter algebras · Quantum groups · Tensor categories �
 
 [**Rota–Baxter operators on skew braces**](https://doi.org/10.3390/math12111671)<br>**Ximu Wang**, Chongxia Zhang, and Liangyun Zhang. *Mathematics* 12 (2024), 1671.
 
-## Beyond mathematics 🏓
+## Table Tennis
 
 I am a passionate table tennis enthusiast. I believe a table tennis match is like solving a mathematical problem: during a match, I continually look for tactics to beat my opponent.
