@@ -5,7 +5,7 @@ author_profile: true
 redirect_from: ["/about/", "/about.html"]
 ---
 
-I am Ximu Wang. My interests center on algebra and related structures.
+Welcome to my homepage!
 
 ## Research interests
 
