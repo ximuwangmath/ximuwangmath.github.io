@@ -9,7 +9,7 @@ I am Ximu Wang. My interests center on algebra and related structures.
 
 ## Research interests
 
-Hopf algebras · Rota–Baxter algebras · Quantum groups · Tensor categories · Vertex operator algebras
+Representation theory of vertex operator algebras, tensor categories, and quantum groups
 
 ## Publications
 
