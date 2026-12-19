@@ -44,3 +44,6 @@ body { background-image: url("/images/homepage-background.jpg"); background-size
 .page__footer::after { content: "Background photo: Edoardo Bortoli / Unsplash"; display: block; max-width: 1280px; margin: auto; padding: 0 1em 1em; font-size: 0.65em; }
 
 .page__footer { display: none; }
+
+html { background: url("/images/homepage-background.jpg") center center / cover no-repeat fixed; }
+body { min-height: 100vh; }
