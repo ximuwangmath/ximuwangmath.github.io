@@ -19,4 +19,4 @@ Hopf algebras · Rota–Baxter algebras · Quantum groups · Tensor categories �
 
 ## Beyond mathematics 🏓
 
-I am a passionate table tennis enthusiast.
+I am a passionate table tennis enthusiast. I believe a table tennis match is like solving a mathematical problem: during a match, I continually look for tactics to beat my opponent.
