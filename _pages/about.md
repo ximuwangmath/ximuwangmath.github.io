@@ -5,7 +5,7 @@ author_profile: true
 redirect_from: ["/about/", "/about.html"]
 ---
 
-I am Ximu Wang, a mathematics master's student at Rutgers University. My interests center on algebra and related structures.
+I am Ximu Wang. My interests center on algebra and related structures.
 
 ## Research interests
 
@@ -19,4 +19,4 @@ Hopf algebras · Rota–Baxter algebras · Quantum groups · Tensor categories �
 
 ## Beyond mathematics 🏓
 
-I also enjoy table tennis.
+I am a passionate table tennis enthusiast.
