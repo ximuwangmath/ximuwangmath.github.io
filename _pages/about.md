@@ -20,3 +20,9 @@ Representation theory of vertex operator algebras, tensor categories, and quantu
 ## Table Tennis
 
 I am a passionate table tennis enthusiast. I believe a table tennis match is like solving a mathematical problem: during a match, I continually look for tactics to beat my opponent.
+
+<div style="display: flex; flex-wrap: wrap; gap: 12px; align-items: flex-start;">
+  <img src="/images/c4c0141119cd0a365c69dbae288b3746.JPG" alt="Table tennis match" style="width: 100%; max-width: 240px; height: auto;">
+  <img src="/images/IMG_2536.JPG" alt="Table tennis team" style="width: 100%; max-width: 240px; height: auto;">
+  <img src="/images/table-tennis-team.png" alt="Rutgers table tennis team" style="width: 100%; max-width: 240px; height: auto;">
+</div>
