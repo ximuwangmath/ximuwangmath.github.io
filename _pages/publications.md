@@ -37,4 +37,4 @@ author_profile: true
 
 
 
-<style>body { background-image: linear-gradient(rgba(255,255,255,0.3), rgba(255,255,255,0.3)), url("/images/homepage-background.jpg"); } #main { background-color: transparent; }</style>
+<style>#main { background-color: transparent; box-shadow: none; } #main, #main * { color: #fff; text-shadow: 0 1px 3px #000, 0 0 4px #000; } #main a { text-decoration: underline; }</style>
