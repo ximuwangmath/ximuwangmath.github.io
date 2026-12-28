@@ -4,7 +4,7 @@ title: "Table Tennis"
 author_profile: true
 ---
 
-I am a passionate table tennis amateur. I believe playing table tennis match is like solving a mathematical problem: during a match, I continually look for tactics to beat my opponent. 
+I am a passionate table tennis amateur. During a match, I read my opponent to find tactics to beat them, much like solving different mathematical problems.
 
 During elementary school, middle school, high school, and university, I represented my schools in table tennis competitions at the provincial and city levels in China. I also represented Rutgers University in state- and national-level competitions in the United States.
 
