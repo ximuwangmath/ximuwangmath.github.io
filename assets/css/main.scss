@@ -50,7 +50,7 @@ body { min-height: 100vh; }
 
 body, h1, h2, h3, h4, h5, h6 { font-family: "Helvetica", "Arial", sans-serif; }
 
-#main { max-width: none; background-color: color-mix(in srgb, var(--global-bg-color) 70%, transparent); }
+#main { max-width: none; background-color: color-mix(in srgb, var(--global-bg-color) 60%, transparent); }
 .masthead__inner-wrap { max-width: none; }
 .page { padding-right: 0; }
 
