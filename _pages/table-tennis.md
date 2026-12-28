@@ -18,3 +18,4 @@ My current USATT rating is 1843.
   <img src="/images/c4c0141119cd0a365c69dbae288b3746.JPG" alt="Table tennis match" style="width: 100%; max-width: 240px; height: auto;">
 </div>
 <style>#main .page__title { display: none; } @media (min-width: 64em) { #main .page { position: relative; left: -128px; } }</style>
+<style>#main .page img { aspect-ratio: 5 / 4; object-fit: cover; }</style>
