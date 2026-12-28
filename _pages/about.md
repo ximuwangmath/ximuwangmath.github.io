@@ -12,3 +12,4 @@ I like Math and Table tennis.
 
 Representation theory of vertex operator algebras, tensor categories, and quantum groups
 
+In China, I studied Rota–Baxter algebras and Hopf braces for three years.
