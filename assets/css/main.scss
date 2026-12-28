@@ -60,3 +60,10 @@ body, h1, h2, h3, h4, h5, h6 { font-family: "Helvetica", "Arial", sans-serif; }
 #main { background-color: transparent; box-shadow: none; }
 #main, #main * { color: #fff; text-shadow: 0 1px 3px #000, 0 0 4px #000; }
 #main a { text-decoration: underline; }
+
+/* Show the background behind the navigation bar. */
+.masthead, .greedy-nav { background: transparent; }
+.masthead::after { background: transparent; }
+.greedy-nav .visible-links a { color: #fff; text-shadow: 0 1px 3px #000, 0 0 4px #000; }
+.greedy-nav .visible-links a:hover { color: #fff; }
+.greedy-nav > .greedy-nav__toggle { background: transparent; color: #fff; }
