@@ -36,3 +36,5 @@ author_profile: true
 
 
 
+
+<style>body { background-image: linear-gradient(rgba(255,255,255,0.3), rgba(255,255,255,0.3)), url("/images/homepage-background.jpg"); } #main { background-color: transparent; }</style>
