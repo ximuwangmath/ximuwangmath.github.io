@@ -10,9 +10,9 @@ author_profile: true
 {% endif %}
 
 {% include base_path %}
-[**The deformation and construction of Nijenhuis paired modules**](https://dergipark.org.tr/en/pub/ieja/article/1580177)<br>Yunfei Fang, **Ximu Wang**, and Liangyun Zhang. *International Electronic Journal of Algebra* 38 (2025), 52–69.
+1. [**The deformation and construction of Nijenhuis paired modules**](https://dergipark.org.tr/en/pub/ieja/article/1580177)<br>Yunfei Fang, **Ximu Wang**, and Liangyun Zhang. *International Electronic Journal of Algebra* 38 (2025), 52–69.
 
-[**Rota–Baxter operators on skew braces**](https://doi.org/10.3390/math12111671)<br>**Ximu Wang**, Chongxia Zhang, and Liangyun Zhang. *Mathematics* 12 (2024), 1671.
+2. [**Rota–Baxter operators on skew braces**](https://doi.org/10.3390/math12111671)<br>**Ximu Wang**, Chongxia Zhang, and Liangyun Zhang. *Mathematics* 12 (2024), 1671.
 <!-- New style rendering if publication categories are defined -->
 {% if site.publication_category %}
   {% for category in site.publication_category  %}
@@ -38,3 +38,4 @@ author_profile: true
 
 
 <style>#main { background-color: transparent; box-shadow: none; } #main, #main * { color: #fff; text-shadow: 0 1px 3px #000, 0 0 4px #000; } #main a { text-decoration: underline; }</style>
+<style>#main .archive > .page__title { display: none; } #main .archive { font-size: 0.9em; } @media (min-width: 64em) { #main .archive { position: relative; left: -28px; } }</style>
