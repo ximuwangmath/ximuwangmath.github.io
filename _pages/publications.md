@@ -38,5 +38,5 @@ author_profile: true
 
 
 <style>#main { background-color: transparent; box-shadow: none; } #main, #main * { color: #fff; text-shadow: 0 1px 3px #000, 0 0 4px #000; } #main a { text-decoration: underline; }</style>
-<style>#main .archive > .page__title { display: none; } #main .archive { font-size: 0.9em; } @media (min-width: 64em) { #main .archive { position: relative; left: -28px; } }</style>
+<style>#main .archive > .page__title { display: none; } #main .archive { font-size: 0.9em; } @media (min-width: 64em) { #main .archive { position: relative; left: -102px; } }</style>
 <style>@media (min-width: 64em) { #main .archive ol { padding-left: 0; } }</style>
