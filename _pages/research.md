@@ -8,4 +8,4 @@ My current research interests are representation theory of vertex operator algeb
 
 At Nanjing Agricultural University, I studied Rota–Baxter algebras and Hopf braces for three years.
 
-<style>#main .page__title { display: none; } @media (min-width: 64em) { #main .page { position: relative; left: -28px; } }</style>
+<style>#main .page__title { display: none; } @media (min-width: 64em) { #main .page { position: relative; left: -128px; } }</style>
